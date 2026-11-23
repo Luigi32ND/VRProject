@@ -40,6 +40,7 @@ public class ActivateCans
 
     void EnablePhysics()
     {
+        //Enable the physics
         foreach (var rb in cans)
         {
             rb.isKinematic = false;
@@ -49,6 +50,7 @@ public class ActivateCans
     }
     void PlayAudio()
     {
+        //Pla audio source once
         if (audioSource != null && audio != null)
         {
             audioSource.PlayOneShot(audio);
